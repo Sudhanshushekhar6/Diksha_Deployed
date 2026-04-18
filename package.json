@@ -11,7 +11,7 @@
     "start": "node app.js"
   },
   "keywords": [],
-  "author": "Ayush",
+  "author": "Sudhanshu",
   "license": "ISC",
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
