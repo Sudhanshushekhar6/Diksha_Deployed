@@ -23,7 +23,7 @@ app.post('/search', async (req, res) => {
             max_tokens: 150
         }, {
             headers: {
-                'Authorization': 'AIzaSyDcCbEutpObDTjlfJeVeU2sSvbyJML-yh0', 
+                'Authorization': 'GEMINI_API_KEY', 
                 'Content-Type': 'application/json'
             }
         });
